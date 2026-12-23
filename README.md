@@ -1,5 +1,9 @@
 ﻿# catfda
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![](https://cranlogs.r-pkg.org/badges/catfda)
+[![CRAN](https://www.r-pkg.org/badges/version/catfda)](https://CRAN.R-project.org/package=catfda)
+
 R package for **categorical functional data analysis**. Implements the methods
 described in:
 
